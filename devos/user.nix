@@ -14,10 +14,9 @@ in {
     uid = 1000;
     isNormalUser = true;
     description = "Juk";
-    extraGroups = [ "wheel" "networkmanager" "input" "docker" "vboxusers" "nordvpn" ];
+    extraGroups = [ "wheel" "networkmanager" "input" "docker" "vboxusers" ];
     packages = with pkgs; [
       java-version
-      jetbrains-toolbox
       sublime4
     ];
   };

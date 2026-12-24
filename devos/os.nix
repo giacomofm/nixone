@@ -12,16 +12,16 @@
 
   # Boot
   boot.loader.timeout = 3;
-  boot.loader.efi.canTouchEfiVariables = true;
+  boot.loader.efi.canTouchEfiVariables = false; # UTM: NVRAM non affidabile, usa il path EFI di fallback
   boot.loader.systemd-boot.enable = true;
   boot.loader.systemd-boot.editor = false;
 
   # Network
   networking.hostName = "devsnix";
 
-  # NordVPN
-  services.nordvpn.enable = true;
-  networking.firewall.checkReversePath = "loose";
+  # UTM (QEMU guest)
+  services.qemuGuest.enable = true;
+  services.spice-vdagentd.enable = true; # clipboard condivisa e risoluzione dinamica
 
   # Docker
   virtualisation.docker.enable = true;
@@ -45,7 +45,5 @@
     ffmpeg
     loupe
     gparted
-    nordvpn
-    cpu-x
   ];
 }
