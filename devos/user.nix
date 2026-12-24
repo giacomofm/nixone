@@ -21,7 +21,7 @@ in {
     ];
   };
   home-manager.users.juk = { pkgs, ... }: {
-    home.stateVersion = "25.11";
+    home.stateVersion = "26.11";
 #    home.file.".config/hypr/hyprland.lua".source = ../apps/hypr/hyprland.lua;
     home.sessionVariables = {
       JAVA_HOME = "${java-version}";
